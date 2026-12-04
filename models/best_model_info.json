@@ -1,0 +1,17 @@
+{
+  "model_name": "MobileNetV2",
+  "file": "best_model.keras",
+  "input_size": [
+    224,
+    224
+  ],
+  "preprocessing": "resize to 224x224, divide pixel values by 255.0 (range 0-1). Any backbone-specific scaling is already inside the model.",
+  "class_names": [
+    "bird",
+    "drone"
+  ],
+  "output": "single sigmoid = probability of class index 1 (drone). Probability of bird = 1 - output.",
+  "threshold": 0.5,
+  "test_accuracy": 0.9721,
+  "test_f1": 0.9715
+}

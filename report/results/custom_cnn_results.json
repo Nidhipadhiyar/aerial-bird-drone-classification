@@ -1,0 +1,11 @@
+{
+  "model": "Custom CNN",
+  "test_accuracy": 0.8511627906976744,
+  "precision_drone": 0.8522727272727273,
+  "recall_drone": 0.7978723404255319,
+  "f1_drone": 0.8241758241758241,
+  "train_time_sec": 414.9696159362793,
+  "epochs_run": 14,
+  "total_params": 1208161,
+  "model_size_mb": 14.65
+}

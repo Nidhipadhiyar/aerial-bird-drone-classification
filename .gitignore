@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets - keep locally; do not upload
+classification_dataset/
+object_detection_Dataset/
+object_detection_Dataset.zip
+
+# Duplicate / unused model weights
+models/mobilenetv2.keras
+models/custom_cnn.keras
